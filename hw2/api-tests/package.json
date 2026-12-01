@@ -1,0 +1,14 @@
+{
+  "name": "pizza-api-test-report-tools",
+  "private": true,
+  "description": "Report generation and screenshot tools; API tests are implemented in C++23",
+  "scripts": {
+    "report": "allure generate allure-results --clean -o allure-report",
+    "report:open": "allure open allure-report",
+    "report:screenshot": "node scripts/capture-report.mjs"
+  },
+  "devDependencies": {
+    "allure-commandline": "2.46.2",
+    "playwright": "1.65.1"
+  }
+}
