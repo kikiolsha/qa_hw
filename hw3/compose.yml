@@ -1,0 +1,9 @@
+services:
+  browser:
+    image: selenium/standalone-chrome:4.54.0-20261124
+    shm_size: 2gb
+    ports:
+      - "127.0.0.1:${WEBDRIVER_PORT:-4444}:4444"
+    environment:
+      SE_START_VNC: "false"
+      SE_NODE_MAX_SESSIONS: "1"
